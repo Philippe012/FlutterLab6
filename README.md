@@ -1,16 +1,31 @@
-# fcm_lab
+# Flutter Lab 6 – Firebase Cloud Messaging (FCM)
 
-A new Flutter project.
+A simple Flutter mobile app built for **Year 3 CSE Lab 6** to demonstrate **push notifications using Firebase Cloud Messaging (FCM)**.
 
-## Getting Started
+## ✅ Features
 
-This project is a starting point for a Flutter application.
+* Firebase Cloud Messaging integration
+* Notification permission request
+* Device token display
+* Foreground and background notifications
+* Popup alert when notification is received
+* Message displayed inside app UI
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 How to Run
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+1. Clone the project
+2. Run `flutter pub get`
+3. Connect a real device
+4. Run `flutter run`
+5. Send a test notification from Firebase Console
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📸 Submission Includes
+
+* Flutter source code
+* Firebase setup
+* PDF report with screenshots
+* Summary of observations and steps
+
+## 👨‍💻 Author
+
+Philippe Mugisha

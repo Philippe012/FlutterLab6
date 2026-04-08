@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "776497417130",
+    "project_id": "cse-fcm-lab",
+    "storage_bucket": "cse-fcm-lab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:776497417130:android:4d81fb3d0e2df6469d39d3",
+        "android_client_info": {
+          "package_name": "com.example.fcm_lab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLr95XN9i_zxi9IumXI2DTUAhlqhFYPuA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
